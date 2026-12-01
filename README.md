@@ -116,6 +116,7 @@ Big thanks to our contributors for elevating our project with their dedication a
 We have [**20+ Digital Ocean Terraform Modules**](https://github.com/orgs/terraform-do-modules/repositories) 🙌. You could consider them finished, but, with enthusiasts like yourself, we are able to ever improve them, so we call our status - improvement in progress.
 
 - [**Terraform Module Registry**](https://registry.terraform.io/namespaces/terraform-do-modules): Discover our Terraform modules here.
+- [**CloudDrove Open Source**](https://clouddrove.com/open-source): See all 200+ open-source Terraform modules from CloudDrove, the team that maintains this module.
 
 ---
 
